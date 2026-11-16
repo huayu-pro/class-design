@@ -1,5 +1,7 @@
 # 星火与河流 · 社会主义学说与运动史
 
+**在线阅读：<https://huayu-pro.github.io/socialism-history/>**
+
 一部以**学说、运动、制度**三重视角编纂的社会主义史数字长卷。
 
 站点为单文件静态页面（`index.html`，资源内嵌，无外部依赖），通过 GitHub Pages 发布。
