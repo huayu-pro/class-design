@@ -13,6 +13,7 @@
       --border: #dfd7c8;
       --accent-red: #8c2d25;
       --accent-blue: #23496d;
+      --accent-gold: #9a6608;
       --shadow: 0 10px 30px rgba(30, 28, 24, 0.06);
     }
 
@@ -25,6 +26,7 @@
         --border: #332f28;
         --accent-red: #d46a5e;
         --accent-blue: #6fa3d2;
+        --accent-gold: #d4a24a;
         --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
       }
     }
@@ -113,6 +115,10 @@
       border-color: var(--accent-blue);
     }
 
+    .card.gold:hover {
+      border-color: var(--accent-gold);
+    }
+
     .tag {
       display: inline-block;
       font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -131,6 +137,11 @@
     .card.blue .tag {
       color: var(--accent-blue);
       background: rgba(35, 73, 109, 0.1);
+    }
+
+    .card.gold .tag {
+      color: var(--accent-gold);
+      background: rgba(154, 102, 8, 0.12);
     }
 
     .card h2 {
@@ -166,6 +177,11 @@
       font-weight: 600;
     }
 
+    .card.gold .cta {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
     footer {
       margin-top: 2.5rem;
       font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -188,7 +204,7 @@
     <header>
       <div class="eyebrow">Coursework Archive · huayu-pro/class-design</div>
       <h1>课程设计合集</h1>
-      <p class="subtitle">政治思想史与社会主义史交互式数字阅读长卷合集，纯静态单文件构建，支持离线阅读。</p>
+      <p class="subtitle">政治思想史、社会主义史与经典精读交互式数字阅读合集，纯静态构建，支持离线阅读。</p>
     </header>
 
     <section class="grid">
@@ -215,11 +231,23 @@
           <span class="cta">进入阅读 →</span>
         </div>
       </a>
+
+      <a class="card gold" href="./chidian-jingwei/">
+        <div>
+          <span class="tag">科学社会主义 · Constructivist Reader</span>
+          <h2>赤典经纬 · 科学社会主义四书精读与比较研习系统</h2>
+          <p>构成主义学术排版风格的交互式精读系统，完整收录三部马恩经典与高放《科学社会主义学科基本问题研究》，集成跨书对读、知识图谱、思维导图、302 条名词词典与标注进度追踪。</p>
+        </div>
+        <div class="meta">
+          <span>四书全文 · 三套视觉模式</span>
+          <span class="cta">进入阅读 →</span>
+        </div>
+      </a>
     </section>
 
     <footer>
       <span>GitHub Repository: <a href="https://github.com/huayu-pro/class-design" target="_blank" rel="noopener">huayu-pro/class-design</a></span>
-      <span>Static HTML · No external dependencies</span>
+      <span>Static Sites · GitHub Pages</span>
     </footer>
   </main>
 </body>
