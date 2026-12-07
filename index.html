@@ -14,6 +14,7 @@
       --accent-red: #8c2d25;
       --accent-blue: #23496d;
       --accent-gold: #9a6608;
+      --accent-green: #145939;
       --shadow: 0 10px 30px rgba(30, 28, 24, 0.06);
     }
 
@@ -27,6 +28,7 @@
         --accent-red: #d46a5e;
         --accent-blue: #6fa3d2;
         --accent-gold: #d4a24a;
+        --accent-green: #78b894;
         --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
       }
     }
@@ -119,6 +121,10 @@
       border-color: var(--accent-gold);
     }
 
+    .card.green:hover {
+      border-color: var(--accent-green);
+    }
+
     .tag {
       display: inline-block;
       font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -142,6 +148,11 @@
     .card.gold .tag {
       color: var(--accent-gold);
       background: rgba(154, 102, 8, 0.12);
+    }
+
+    .card.green .tag {
+      color: var(--accent-green);
+      background: rgba(20, 89, 57, 0.1);
     }
 
     .card h2 {
@@ -179,6 +190,11 @@
 
     .card.gold .cta {
       color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .card.green .cta {
+      color: var(--accent-green);
       font-weight: 600;
     }
 
@@ -240,6 +256,18 @@
         </div>
         <div class="meta">
           <span>四书全文 · 三套视觉模式</span>
+          <span class="cta">进入阅读 →</span>
+        </div>
+      </a>
+
+      <a class="card green" href="./political-thought-reader/">
+        <div>
+          <span class="tag">西方政治思想史 · Bauhaus Reader</span>
+          <h2>政治思想精读卷 · 西方政治思想史交互式精读系统</h2>
+          <p>包豪斯排版的精读工作台：A/B/C/D 四大模块精读、15 篇专题论文与 17 部中文原著全文，集成思想张力图谱、思想家比较矩阵、思维导图、27 条术语词典、脚注批注与阅读进度。</p>
+        </div>
+        <div class="meta">
+          <span>36 部文献 · 三套视觉模式</span>
           <span class="cta">进入阅读 →</span>
         </div>
       </a>
